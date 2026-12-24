@@ -1,5 +1,23 @@
 {
-  "last_updated": "2026-12-23T20:45:23.834241+00:00",
-  "total": 0,
-  "licitacoes": []
+  "last_updated": "2026-12-24T20:02:04.606718+00:00",
+  "total": 1,
+  "licitacoes": [
+    {
+      "id": "dba67aa2de631dfe87231f7c1e55eddd",
+      "orgao": "Secretaria Executiva",
+      "ambito": "Federal",
+      "objeto": "AVISO DE SUSPENSÃO CONCORRÊNCIA Nº 71/2026 - UASG 280003 Edital nº 2/2026 Processo Administrativo nº 52315.102227/2023-43 Objeto da Contratação: Contratação de empresa para prestação de serviços de co",
+      "modalidade": "Concorrência",
+      "valor_estimado": null,
+      "prazo_proposta": null,
+      "data_publicacao": "2026-12-21",
+      "fonte_url": "https://www.in.gov.br/en/web/dou/-/aviso-de-suspensao-751280855",
+      "link_edital": null,
+      "fonte": "DOU",
+      "relevance_score": 0,
+      "categoria": null,
+      "justificativa": "",
+      "tipo_aviso": "suspensão"
+    }
+  ]
 }
